@@ -61,6 +61,9 @@ const SpinnerContainer = styled.div`
   opacity: 0;
 `;
 
+/* The flex basis is the whole area: the icon, the space either side of it and, with `border-box`,
+   the divider. Centring places the icon, so there is no `padding`: it would count that space
+   twice. */
 const IconArea = styled.div<{ $position?: string; $loading: boolean }>`
   position: relative;
   height: inherit;
@@ -68,9 +71,9 @@ const IconArea = styled.div<{ $position?: string; $loading: boolean }>`
   justify-content: center;
   align-items: center;
   overflow: hidden;
-  flex: 0 0 calc((var(--button-h-padding)* 2) + var(--button-icon-size));
+  box-sizing: border-box;
+  flex: 0 0 calc((var(--button-icon-h-padding) * 2) + var(--button-icon-size));
   border: 0px solid var(--button-divider-color);
-  padding: 0 var(--button-h-padding);
 
   ${({ $position }) => css`
     order: ${$position && $position === 'left' ? 0 : 2};
