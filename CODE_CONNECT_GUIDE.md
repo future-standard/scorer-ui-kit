@@ -130,9 +130,15 @@ A node that was deleted in Figma is reported and removed from the snapshot. Its 
 
 ## Publishing
 
-Publishing changes what everyone in the organisation sees in Figma, so a maintainer does it, after the pull request is merged and from an up-to-date `main`:
+Publishing is part of the stable release. When `/release` pushes the `vX.Y.Z` tag, `.github/workflows/publish.yml` publishes to npm and then to Figma, so Dev Mode shows the props of the version people can install. Betas do not publish to Figma.
 
-1. Export `FIGMA_ACCESS_TOKEN` in the shell. Never commit it.
+The job needs the `FIGMA_ACCESS_TOKEN` secret, which expires. Setup and renewal are described under [Figma token](packages/ui-lib/README.md#figma-token).
+
+Before a release, run `/code-connect-sync` if the design files changed. The release publishes the templates as they are and does not compare them with Figma.
+
+To publish by hand, for example to fix a wrong snippet between releases, a maintainer does the following from an up-to-date `main`. Everyone in the organisation sees the result immediately.
+
+1. Export `FIGMA_ACCESS_TOKEN` in the shell, or put it in the git-ignored `.env` file at the repository root. Never commit it.
 2. `npm run figma:publish:dry`
 3. `npm run figma:publish`
 4. Select a Button in Dev Mode and check the snippet.
@@ -141,7 +147,7 @@ All mappings are published under the label `React`. A second repository that pub
 
 This repository owns the mappings for both Figma files, including SCORER Icons. The icons themselves live in their own repository and reach this one as `@future-standard/icons`, but that repository does not publish mappings. The new UI kit (v4) uses these icons only as a legacy set and will get its own icon solution, so it must not publish mappings for the SCORER Icons file either.
 
-To remove a mapping, unpublish it before deleting its template:
+The release does not remove mappings. To remove one, unpublish it before deleting its template:
 
 ```bash
 npx figma connect unpublish --node <figma url> --label React

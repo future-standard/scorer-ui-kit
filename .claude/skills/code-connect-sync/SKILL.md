@@ -13,7 +13,7 @@ allowed-tools: Bash(npm run figma:check*) Bash(npm run figma:snapshot*) Bash(npm
 
 ## Core rules
 
-- Never run `npm run figma:publish`. A maintainer publishes after the merge.
+- Never run `npm run figma:publish`. The next stable release publishes.
 - Never write to the Figma files. The snapshot scripts only read.
 - Never look for a Figma token in files. If a command needs one and it is not set, say so and continue.
 - Never edit a snapshot by hand to make the check pass.
@@ -29,4 +29,4 @@ allowed-tools: Bash(npm run figma:check*) Bash(npm run figma:snapshot*) Bash(npm
 5. **Update the templates.** Fix what the check reports, map new properties that have a code prop, and add the rest to "Known gaps" in the guide.
 6. **Update `unmapped.json`** for every export or icon that stays unmapped. The reason must be true today.
 7. **Verify.** Run `npm run figma:check` and `npm run check`, then `npm run figma:check:print -- <name>` for each changed template, and read the snippets.
-8. **Summarise**: what changed in Figma, what changed in the templates, what could not be mapped and why, and that a maintainer still has to publish.
+8. **Summarise**: what changed in Figma, what changed in the templates, what could not be mapped and why, and that Figma updates with the next stable release.

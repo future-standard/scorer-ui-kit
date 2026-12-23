@@ -196,7 +196,18 @@ When this skill says "stop": halt automatic progression, tell the user exactly w
    git ls-remote --exit-code --tags origin "v<VERSION>"
    ```
 
-9. **Clean up the release notes file**
+9. **Check the publish workflow**
+   - Find the run for the tag, then watch it:
+
+     ```bash
+     gh run list --workflow publish.yml --branch "v<VERSION>" --limit 1
+     gh run watch <RUN_ID> --exit-status
+     ```
+
+   - It has two jobs: `publish` (npm) and `publish-figma` (Code Connect).
+   - If only `publish-figma` fails, the npm release is complete. Tell the user, and point them to "Figma token" in `packages/ui-lib/README.md`, because an expired token is the usual cause. Do not create a new version or tag for it.
+
+10. **Clean up the release notes file**
    - Ask the user whether to keep or delete `release_scorer-ui-kit_<TODAY>.md`.
    - If delete:
 
