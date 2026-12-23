@@ -135,7 +135,9 @@ Publishing changes what everyone in the organisation sees in Figma, so a maintai
 3. `npm run figma:publish`
 4. Select a Button in Dev Mode and check the snippet.
 
-All mappings are published under the label `React`. A second repository that publishes the same nodes under the same label would overwrite them, so this repository is the only one that should publish the two files above under it.
+All mappings are published under the label `React`. A second repository that publishes the same nodes under the same label would overwrite them.
+
+This repository owns the mappings for both Figma files, including SCORER Icons. The icons themselves live in their own repository and reach this one as `@future-standard/icons`, but that repository does not publish mappings. The new UI kit (v4) uses these icons only as a legacy set and will get its own icon solution, so it must not publish mappings for the SCORER Icons file either.
 
 To remove a mapping, unpublish it before deleting its template:
 
