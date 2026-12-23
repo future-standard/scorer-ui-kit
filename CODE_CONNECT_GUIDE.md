@@ -48,6 +48,8 @@ npm run figma:publish
 
 It compares against the snapshot, not against live Figma. A change made in Figma is only noticed after the snapshot is refreshed.
 
+`figma:preview` renders on Figma's side without publishing. Until a nested component is published, its parent shows `no Code Connect template found`, `NoIcon` or an empty value in its place, even when both templates are previewed together. `figma:check` covers nesting offline.
+
 ## When something changes
 
 ### A component's props change in code
