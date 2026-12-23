@@ -1,0 +1,12 @@
+{
+  "extends": "./packages/ui-lib/tsconfig.json",
+  "compilerOptions": {
+    "types": ["@figma/code-connect/figma-types"]
+  },
+  "include": [
+    "packages/ui-lib/src/**/*.figma.ts",
+    "packages/ui-lib/src/**/*.figma.batch.ts",
+    "packages/ui-lib/code-connect/helpers.ts"
+  ],
+  "exclude": []
+}

@@ -1,0 +1,503 @@
+{
+  "templateFile": "./Icons.figma.batch.ts",
+  "components": [
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-846",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "ActionPause"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-252",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Add"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=26-22",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Analyse"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-263",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Back"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-298",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "BigWarning"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-239",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Broken"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-310",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Camera"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-788",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "ClearField"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-763",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Close"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-647",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "CloseCompact"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-760",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Copy"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-294",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Critical"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-832",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Crop"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-728",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "DarkMode"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-413",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "DataRetention"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-620",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Date"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-881",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "DateTime"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-766",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Delete"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-379",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "DevicesFolder"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-381",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "DevicesLiveEndpoint"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-349",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "DevicesScorerCamera"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-361",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "DevicesScorerEdge"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-215",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Down"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-246",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Download"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-805",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "DownloadVideo"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-259",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Edit"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-306",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Exclamation"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-677",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "ExternalLink"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-148",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "FeatureLineUi"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-21",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "FeaturePtz"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-109",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Fever"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-947",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "FileTypeImage"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-395",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "FilterAscending"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-401",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "FilterDescending"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-391",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "FilterEllipsis"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-387",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "FilterSorting"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-267",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Forward"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-57",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Gateway"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-650",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Home"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-290",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Information"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-284",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Invalid"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-687",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Language"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-28",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "LayoutGrid"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-211",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "LayoutList"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-217",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Left"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-731",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "LightMode"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-843",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Link"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-42",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Location"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-3",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Locked"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-638",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Menu"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-633",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "MetaCategories"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-628",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "MetaEnabledState"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-625",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "MetaTags"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-956",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "MissingImage"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-407",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "MonitoringProfile"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-646",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "NoIcon"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-654",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Notifications"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-658",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "NotificationsOff"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-875",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "PasswordHide"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-872",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "PasswordShow"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-684",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Pinned"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-849",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Play"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-272",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Question"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-119",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "RecognitionPhoto"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-101",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "RecognitionProfile"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-288",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Required"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-797",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "RetryJob"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-219",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Right"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-753",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Search"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-279",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Success"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-696",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "SwitchAccount"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-84",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "TemperatureAmbient"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-52",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "TemperatureHigh"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-77",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "TemperatureLow"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-71",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "TemperatureNormal"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-417",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Time"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-221",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Unlocked"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-7",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Up"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-421",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Usage"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-681",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "UserProfile"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-748",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "ViewSettings"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-302",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Warning"
+    },
+    {
+      "url": "https://www.figma.com/design/KYA4GLKC3BHt5cOAPK2azD/SCORER-Icons?node-id=0-94",
+      "component": "Icon",
+      "source": "packages/ui-lib/src/Icons/Icon.tsx",
+      "icon": "Zone"
+    }
+  ]
+}
