@@ -93,7 +93,7 @@ npm run sweep
 
 ## Figma Code Connect
 
-Templates named `*.figma.ts` sit next to the components and map the Figma UI Kit to this library. After changing the props of a component, adding a component or adding an icon, run `npm run figma:check` (offline, also run in CI). It fails when a template no longer matches the props, or when a new export is neither mapped nor listed in `packages/ui-lib/code-connect/unmapped.json`. The full process is in [CODE_CONNECT_GUIDE.md](CODE_CONNECT_GUIDE.md), and the `/code-connect-sync` skill runs it. Never publish to Figma from an agent session.
+Templates named `*.figma.ts` sit next to the components and map the Figma UI Kit to this library. After changing the props of a component, adding a component or adding an icon, run `npm run figma:check` (offline, also run in CI). It fails when a template no longer matches the props, or when a new export is neither mapped nor listed in `packages/ui-lib/code-connect/unmapped.json`. The full process is in [CODE_CONNECT_GUIDE.md](CODE_CONNECT_GUIDE.md), and the `/code-connect-sync` skill runs it. Stable releases publish the templates to Figma. Agents must not publish them by hand unless the user explicitly asks.
 
 ## Storybook stories
 
@@ -133,7 +133,7 @@ export const Default: Story = {};
 
 ## Releasing (maintainers)
 
-Use the `/release` skill for stable versions and `/beta-release` for betas. Both open a release PR and tag `main` after the merge; the tag push publishes to npm through OIDC trusted publishing, with no token. Details, including the npm trusted-publisher setup, are in [packages/ui-lib/README.md](packages/ui-lib/README.md#release).
+Use the `/release` skill for stable versions and `/beta-release` for betas. Both open a release PR and tag `main` after the merge; the tag push publishes to npm through OIDC trusted publishing, with no token. A stable release then publishes Code Connect to Figma, which does need a token that expires. Details, including the npm trusted-publisher setup and how to renew the Figma token, are in [packages/ui-lib/README.md](packages/ui-lib/README.md#release).
 
 ## Using the library on your project
 

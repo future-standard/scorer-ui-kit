@@ -106,7 +106,32 @@ Pushing the tag is what publishes. `vX.Y.Z` triggers `.github/workflows/publish.
 
 Both workflows authenticate with npm [trusted publishing](https://docs.npmjs.com/trusted-publishers) (OIDC). There is no npm token anywhere: GitHub issues a short-lived identity token for the run and npm checks it against a trusted publisher configured on the `scorer-ui-kit` package. There are two entries, one per workflow filename (`publish.yml` and `publish-beta.yml`), both for the `future-standard/scorer-ui-kit` repository with no environment. Renaming either workflow file breaks its publish until the matching npm entry is updated. A publish that fails on npm authentication almost always means the entry for that filename is missing or does not have direct publishing enabled; fix it on npm and re-run the workflow for the same tag.
 
-Manual fallback (same result, without the skill):
+After a stable release reaches npm, `publish.yml` also publishes the [Code Connect](../../CODE_CONNECT_GUIDE.md) mappings to Figma, in a separate `publish-figma` job. If that job fails, the npm release is still complete. Betas do not touch Figma.
+
+### Figma token
+
+The `publish-figma` job reads its token from the `FIGMA_ACCESS_TOKEN` GitHub Actions secret. Unlike npm publishing, this token expires and has to be replaced by hand.
+
+| Token | Lifetime | Created by |
+| --- | --- | --- |
+| Figma CLI token (recommended): belongs to the organisation, not to a person | Up to 365 days | A Figma organisation admin |
+| Personal access token: stops working if its owner loses access | Up to 90 days | Anyone with a Dev or Full seat and access to both Figma files |
+
+To set it up, or to replace it before it expires:
+
+1. Create the new token.
+   - **Figma CLI token:** open <https://www.figma.com/developers/tokens> as an admin and use the **Figma CLI** tab. Its scopes are fixed.
+   - **Personal access token:** in Figma, open **Settings > Security > Personal access tokens > Generate new token**. Set **Code Connect** to Write and **File content** to Read.
+2. Copy it straight away, because Figma shows it only once.
+3. In GitHub, open **Settings > Secrets and variables > Actions** and create or update `FIGMA_ACCESS_TOKEN`. Never commit the token or paste it into a chat, an issue or a pull request.
+4. Set a reminder for a week before the new token expires.
+5. Revoke the old token in Figma.
+
+If a release has already failed because of the token, replace it, then open the failed run in GitHub Actions and choose **Re-run failed jobs**. This does not publish to npm again.
+
+### Manual release
+
+Same result, without the skill:
 
 ```
   # Updating to v3.0.11
