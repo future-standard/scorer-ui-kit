@@ -91,6 +91,10 @@ npm run sweep
 - Prefer explicit interfaces for public component props.
 - Comments follow [COMMENT_STYLE_GUIDE.md](COMMENT_STYLE_GUIDE.md). In short: default to none, and write one only when you can name the wrong change it prevents. Design deviations and status notes go in the PR description, not in the code. Keep every comment **out of** `styled` / `css` / `keyframes` template literals — a single backtick inside one ends the literal, and Biome then reformats the result into code that no longer parses.
 
+## Figma Code Connect
+
+Templates named `*.figma.ts` sit next to the components and map the Figma UI Kit to this library. After changing the props of a component, adding a component or adding an icon, run `npm run figma:check` (offline, also run in CI). It fails when a template no longer matches the props, or when a new export is neither mapped nor listed in `packages/ui-lib/code-connect/unmapped.json`. The full process is in [CODE_CONNECT_GUIDE.md](CODE_CONNECT_GUIDE.md), and the `/code-connect-sync` skill runs it. Never publish to Figma from an agent session.
+
 ## Storybook stories
 
 Stories live in `packages/storybook/src/stories/**/*.stories.tsx` and use CSF 3 with Controls. Knobs are gone (issue #370): `@storybook/addon-knobs` is not installed, so do not import it.

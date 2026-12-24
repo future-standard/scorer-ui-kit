@@ -19,5 +19,6 @@
     "noUnusedLocals": true,
     "noUnusedParameters": true
   },
-  "include": ["src"]
+  "include": ["src"],
+  "exclude": ["src/**/*.figma.ts", "src/**/*.figma.batch.ts"]
 }

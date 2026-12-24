@@ -37,6 +37,10 @@ jobs:
     - name: TypeScript check
       run: npm run test:types -w packages/ui-lib
 
+    # Offline: needs no Figma token. See CODE_CONNECT_GUIDE.md.
+    - name: Figma Code Connect check
+      run: npm run figma:check
+
     # ~2s. Targeted regression tests only — behavioural verification is the story sweep
     # (pr-deploy.yml); these cover the few things the sweep structurally cannot see.
     - name: Unit tests
